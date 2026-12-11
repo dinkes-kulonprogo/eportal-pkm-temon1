@@ -1,0 +1,33 @@
+{
+  "name": "e-Portal Digital Puskesmas Temon I",
+  "short_name": "Temon I",
+  "description": "Portal digital: aplikasi, dokumen, link, jadwal, dan direktori unit dalam satu genggaman",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#155e63",
+  "theme_color": "#155e63",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./"
+}
